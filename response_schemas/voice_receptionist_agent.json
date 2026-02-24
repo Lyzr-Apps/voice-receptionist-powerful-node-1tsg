@@ -1,0 +1,20 @@
+{
+  "agent_name": "Voice Receptionist Agent",
+  "agent_type": "voice",
+  "accessor": "voice",
+  "has_module_outputs": false,
+  "schema": {
+    "greeting": "string",
+    "caller_name": "string",
+    "caller_phone": "string",
+    "call_reason": "string",
+    "needs_appointment": "boolean",
+    "appointment_details": {
+      "preferred_date": "string",
+      "preferred_time": "string",
+      "reason": "string"
+    },
+    "call_summary": "string",
+    "faq_answer": "string"
+  }
+}

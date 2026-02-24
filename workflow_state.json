@@ -1,0 +1,21 @@
+{
+  "agents": [
+    {
+      "name": "Voice Receptionist Agent",
+      "agent_id": "699d95f511babb6bd9bda527",
+      "type": "voice",
+      "has_knowledge_base": true,
+      "rag_id": "699d95e2e9e49857cb79f918"
+    },
+    {
+      "name": "Appointment Booking Agent",
+      "agent_id": "699d961a878ad4c6b7212e8e",
+      "type": "standard",
+      "has_knowledge_base": false
+    }
+  ],
+  "knowledge_base": {
+    "rag_id": "699d95e2e9e49857cb79f918",
+    "rag_name": "voicereceptionistbusinesskbt8k1"
+  }
+}

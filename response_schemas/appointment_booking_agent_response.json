@@ -1,0 +1,36 @@
+{
+  "agent_name": "Appointment Booking Agent",
+  "agent_id": "699d961a878ad4c6b7212e8e",
+  "description": "Checks calendar availability and creates appointments based on caller preferences collected by the Voice Receptionist Agent",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "booking_status": "string",
+    "appointment_date": "string",
+    "appointment_time": "string",
+    "appointment_duration": "string",
+    "caller_name": "string",
+    "caller_phone": "string",
+    "appointment_reason": "string",
+    "calendar_event_id": "string",
+    "available_slots": [
+      "string"
+    ],
+    "confirmation_message": "string"
+  },
+  "example_response": {
+    "booking_status": "sample string",
+    "appointment_date": "sample string",
+    "appointment_time": "sample string",
+    "appointment_duration": "sample string",
+    "caller_name": "sample string",
+    "caller_phone": "sample string",
+    "appointment_reason": "sample string",
+    "calendar_event_id": "sample string",
+    "available_slots": [
+      "sample string"
+    ],
+    "confirmation_message": "sample string"
+  }
+}

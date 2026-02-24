@@ -1,0 +1,18 @@
+{
+  "agent_name": "Appointment Booking Agent",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "schema": {
+    "booking_status": "string",
+    "appointment_date": "string",
+    "appointment_time": "string",
+    "appointment_duration": "string",
+    "caller_name": "string",
+    "caller_phone": "string",
+    "appointment_reason": "string",
+    "calendar_event_id": "string",
+    "available_slots": ["string"],
+    "confirmation_message": "string"
+  }
+}
